@@ -1,4 +1,4 @@
-# HueFlow — 알고리즘으로 설계하는 완벽한 컬러 하모니와 그래디언트
+# HueFlow — 알고리즘으로 설계하는 컬러 조합과 그래디언트
 
 자연어 입력으로 팔레트를 생성하고, 컬러 하모니·그래디언트·테마를 한 화면에서 다루는 프리미엄 디자이너 도구입니다. Next.js 16 App Router + React 19 위에서 Tailwind v4와 styled-components를 함께 쓰며, Google Gemini API로 AI 테마를 즉석에서 생성합니다.
 
